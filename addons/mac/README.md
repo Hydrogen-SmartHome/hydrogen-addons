@@ -1,6 +1,8 @@
-# Mac
+# Mac presence and power
 
-Shows, for each Mac:
+[All add-ons](../../) &nbsp; | &nbsp; [Settings fields](addon.json) &nbsp; | &nbsp; [Source](mac.py)
+
+## Signals and permissions
 
 - **In use:** someone typed or moved the mouse in the last 2 minutes and the
   screen isn't locked. Handy for "nobody's at the desk" automations.
@@ -15,9 +17,12 @@ When a Mac sleeps or shuts down, its sensors show as unavailable.
 
 ## On the Mac that runs Hydrogen
 
-Open **Settings → Add-ons → Mac** and enable it.
+Open **Settings > Add-ons > Mac** and enable it.
 
-## On other Macs
+## Run on a second Mac
+
+<details>
+<summary>Broker login and LaunchAgent configuration</summary>
 
 1. On the Hydrogen server, add a broker login for the Mac to
    `data/mqtt_users.json`, e.g. `"mac-mini": "a-long-random-password"`, and
@@ -51,5 +56,9 @@ Open **Settings → Add-ons → Mac** and enable it.
      <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
    </dict></plist>
    ```
+
+</details>
+
+## Verify the bridge
 
 Run tests with `python3 -m unittest discover -s addons/mac` from the add-ons repository.

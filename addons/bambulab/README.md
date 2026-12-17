@@ -1,9 +1,13 @@
 # Bambu Lab LAN monitoring
 
+[All add-ons](../../) &nbsp; | &nbsp; [Settings fields](addon.json) &nbsp; | &nbsp; [Source](bambu.py)
+
 Run one Python process per printer alongside Hydrogen. The printer must
 allow local MQTT access on TCP port 8883. Check its network settings for
 the IP address and LAN access code, and its device information for the
 serial number. Use the exact serial number including case.
+
+## Verify the printer
 
 The first connection trusts the certificate presented by the printer.
 Verify the IP address and use a trusted network for setup. The bridge
@@ -12,13 +16,17 @@ stores the certificate fingerprint in
 refuses to send the access code. Verify the printer and certificate change
 before moving the old fingerprint file aside and restarting the bridge.
 
+## Connect one printer
+
 From the hydrogen-home repository root, install the Python runtime dependencies once with
 `python3 -m venv .venv` and `.venv/bin/pip install ./sdk/python`. Start Hydrogen
 from the repository root. Hydrogen supplies the MQTT connection automatically.
 
-Open **Settings → Add-ons → Bambu Lab → Set up**. Enter the printer IP address,
+Open **Settings > Add-ons > Bambu Lab > Set up**. Enter the printer IP address,
 serial number, LAN access code and optional display name. Select **Save and enable**.
 The Settings form manages one printer.
+
+## Read the last report
 
 Find the printer under devices without a room. It reports print state,
 progress, minutes remaining, current and total layers, and nozzle, bed and
@@ -27,4 +35,4 @@ the printer's last report, so an idle printer may retain the last job's
 progress. The bridge requests a snapshot on connection and listens for
 updates. It sends no print or motion commands.
 
-See the official add-ons repository for tests.
+[Run the bridge tests](../../#contributing) from the add-ons repository.
