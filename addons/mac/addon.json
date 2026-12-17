@@ -1,0 +1,10 @@
+{
+  "name": "Mac",
+  "description": "Battery, charging, whether the Mac is in use, screen lock and sleep. Runs on each Mac.",
+  "command": "python3",
+  "args": ["mac.py"],
+  "fields": [
+    { "key": "MAC_NAME", "label": "Name in Hydrogen (default: the Mac's computer name)", "kind": "text", "required": false },
+    { "key": "MAC_ALLOW_SLEEP", "label": "Allow Hydrogen to put this Mac to sleep: 1 for yes", "kind": "text", "required": false }
+  ]
+}

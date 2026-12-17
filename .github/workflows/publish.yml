@@ -22,6 +22,7 @@ jobs:
       - run: python3 -m unittest discover -s addons/fritzbox
       - run: python3 -m unittest discover -s addons/homeassistant
       - run: python3 -m unittest discover -s addons/hpprinter
+      - run: python3 -m unittest discover -s addons/mac
       - run: python3 -m unittest discover -s addons/proxmox
       - run: python3 -m unittest discover -s shared
       - run: npm ci && npm test

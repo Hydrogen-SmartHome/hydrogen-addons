@@ -14,6 +14,7 @@ PACKAGES = {
     "hpprinter": ("1.0.0", ["hpprinter.py", "README.md"]),
     "homekit": ("1.0.1", ["accessories.js", "bridge.js", "package.json", "package-lock.json", "README.md"]),
     "jellyfin": ("1.0.0", ["bridge.py", "README.md"]),
+    "mac": ("1.0.0", ["mac.py", "README.md"]),
     "proxmox": ("1.0.0", ["proxmox.py", "README.md"]),
     "uptime": ("1.0.0", ["uptime.py"]),
 }
