@@ -1,0 +1,10 @@
+{
+  "name": "HP printer",
+  "description": "Ink or toner levels, printer status and page count, read from the printer on your network.",
+  "command": "python3",
+  "args": ["hpprinter.py"],
+  "fields": [
+    { "key": "HP_HOST", "label": "Printer IP address or hostname", "kind": "text", "required": true },
+    { "key": "HP_LOW", "label": "Warn below this ink level in percent (default 15)", "kind": "text", "required": false }
+  ]
+}

@@ -10,6 +10,7 @@ Open **Settings → Add-on marketplace → Browse** in [Hydrogen](https://github
 | [Bambu Lab](addons/bambulab/) | Print progress, time remaining and temperatures on the LAN | Hydrogen Python SDK |
 | [FRITZ!Box](addons/fritzbox/) | Who's home by Wi-Fi, internet status and speed, guest Wi-Fi, FRITZ!DECT and calls | Hydrogen Python SDK |
 | [Home Assistant](addons/homeassistant/) | Import rooms, device states and controls | Hydrogen Python SDK |
+| [HP printer](addons/hpprinter/) | Ink or toner levels, status and page count | Hydrogen Python SDK |
 | [Jellyfin](shared/README.md#jellyfin) | Remote playback controls | Hydrogen Python SDK |
 | [Uptime log](addons/uptime/) | Record local availability every minute in uptime.csv | Python 3 and Hydrogen on localhost port 8123 |
 
@@ -33,6 +34,7 @@ python3 -m unittest discover -s addons/appletv
 python3 -m unittest discover -s addons/bambulab
 python3 -m unittest discover -s addons/fritzbox
 python3 -m unittest discover -s addons/homeassistant
+python3 -m unittest discover -s addons/hpprinter
 python3 -m unittest discover -s shared
 npm ci --prefix addons/homekit
 npm test --prefix addons/homekit
