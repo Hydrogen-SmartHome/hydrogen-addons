@@ -17,9 +17,9 @@ PACKAGES = {
     "jellyfin": ("1.0.0", ["bridge.py", "README.md"]),
     "mac": ("1.0.0", ["mac.py", "README.md"]),
     "proxmox": ("1.0.0", ["proxmox.py", "README.md"]),
-    "ps4": ("1.0.0", ["remote.py", "requirements.txt"]),
-    "samsungtv": ("1.0.0", ["remote.py", "requirements.txt"]),
-    "wiiu": ("1.0.0", ["remote.py", "requirements.txt"]),
+    "ps4": ("1.0.1", ["remote.py", "requirements.txt"]),
+    "samsungtv": ("1.0.1", ["remote.py", "requirements.txt"]),
+    "wiiu": ("1.0.1", ["remote.py", "requirements.txt"]),
     "uptime": ("1.0.0", ["uptime.py"]),
 }
 
