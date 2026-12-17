@@ -1,0 +1,12 @@
+{
+  "name": "FRITZ!Box",
+  "description": "Who's home by Wi-Fi, internet status and speed, guest Wi-Fi, FRITZ!DECT plugs and thermostats, and incoming calls.",
+  "command": "python3",
+  "args": ["fritzbox.py"],
+  "fields": [
+    { "key": "FRITZ_HOST", "label": "FRITZ!Box address (default fritz.box)", "kind": "text", "required": false },
+    { "key": "FRITZ_USER", "label": "FRITZ!Box user", "kind": "text", "required": false },
+    { "key": "FRITZ_PASSWORD", "label": "Password", "kind": "password", "required": false },
+    { "key": "FRITZ_TRACK", "label": "Phones to show as home or away: names or MAC addresses, comma-separated", "kind": "text", "required": false }
+  ]
+}
