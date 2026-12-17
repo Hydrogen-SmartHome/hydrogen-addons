@@ -6,6 +6,7 @@ import re
 ROOT = Path(__file__).resolve().parent
 LIMIT = 2 * 1024 * 1024
 PACKAGES = {
+    "appletv": ("1.0.0", ["appletv.py", "README.md"]),
     "audiobookshelf": ("1.0.0", ["bridge.py", "README.md"]),
     "bambulab": ("1.0.0", ["bambu.py", "README.md"]),
     "fritzbox": ("1.0.0", ["fritzbox.py", "README.md"]),

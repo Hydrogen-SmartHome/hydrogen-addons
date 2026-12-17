@@ -5,6 +5,7 @@ Open **Settings → Add-on marketplace → Browse** in [Hydrogen](https://github
 | Add-on | Features | Runtime |
 | --- | --- | --- |
 | [Apple Home & Siri](addons/homekit/) | Share selected accessories with Apple Home | Node.js 22 and `npm ci` in the installed homekit directory |
+| [Apple TV & HomePod](addons/appletv/) | Now playing, play and pause, volume, apps and power on the LAN | Hydrogen Python SDK and `pyatv` |
 | [Audiobookshelf](shared/README.md#audiobookshelf) | Latest unfinished audiobook and listening progress | Hydrogen Python SDK |
 | [Bambu Lab](addons/bambulab/) | Print progress, time remaining and temperatures on the LAN | Hydrogen Python SDK |
 | [FRITZ!Box](addons/fritzbox/) | Who's home by Wi-Fi, internet status and speed, guest Wi-Fi, FRITZ!DECT and calls | Hydrogen Python SDK |
@@ -28,6 +29,7 @@ Run the tests from this repository with the SDK installed in the active Python e
 
 ```sh
 python3 -m unittest test_catalog
+python3 -m unittest discover -s addons/appletv
 python3 -m unittest discover -s addons/bambulab
 python3 -m unittest discover -s addons/fritzbox
 python3 -m unittest discover -s addons/homeassistant

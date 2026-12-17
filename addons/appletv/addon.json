@@ -1,0 +1,9 @@
+{
+  "name": "Apple TV & HomePod",
+  "description": "Now playing, play and pause, volume, apps and power for Apple TVs and HomePods on your network.",
+  "command": "python3",
+  "args": ["appletv.py"],
+  "fields": [
+    { "key": "APPLE_HOSTS", "label": "IP addresses, comma-separated (optional; found automatically otherwise)", "kind": "text", "required": false }
+  ]
+}
