@@ -8,6 +8,7 @@ LIMIT = 2 * 1024 * 1024
 PACKAGES = {
     "audiobookshelf": ("1.0.0", ["bridge.py", "README.md"]),
     "bambulab": ("1.0.0", ["bambu.py", "README.md"]),
+    "homeassistant": ("1.0.0", ["bridge.py", "README.md"]),
     "homekit": ("1.0.1", ["accessories.js", "bridge.js", "package.json", "package-lock.json", "README.md"]),
     "jellyfin": ("1.0.0", ["bridge.py", "README.md"]),
     "uptime": ("1.0.0", ["uptime.py"]),

@@ -7,6 +7,7 @@ Open **Settings → Add-on marketplace → Browse** in [Hydrogen](https://github
 | [Apple Home & Siri](addons/homekit/) | Share selected accessories with Apple Home | Node.js 22 and `npm ci` in the installed homekit directory |
 | [Audiobookshelf](shared/README.md#audiobookshelf) | Latest unfinished audiobook and listening progress | Hydrogen Python SDK |
 | [Bambu Lab](addons/bambulab/) | Print progress, time remaining and temperatures on the LAN | Hydrogen Python SDK |
+| [Home Assistant](addons/homeassistant/) | Import rooms, device states and controls | Hydrogen Python SDK |
 | [Jellyfin](shared/README.md#jellyfin) | Remote playback controls | Hydrogen Python SDK |
 | [Uptime log](addons/uptime/) | Record local availability every minute in uptime.csv | Python 3 and Hydrogen on localhost port 8123 |
 
@@ -27,6 +28,7 @@ Run the tests from this repository with the SDK installed in the active Python e
 ```sh
 python3 -m unittest test_catalog
 python3 -m unittest discover -s addons/bambulab
+python3 -m unittest discover -s addons/homeassistant
 python3 -m unittest discover -s shared
 npm ci --prefix addons/homekit
 npm test --prefix addons/homekit
