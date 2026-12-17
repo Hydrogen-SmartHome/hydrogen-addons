@@ -17,6 +17,9 @@ PACKAGES = {
     "jellyfin": ("1.0.0", ["bridge.py", "README.md"]),
     "mac": ("1.0.0", ["mac.py", "README.md"]),
     "proxmox": ("1.0.0", ["proxmox.py", "README.md"]),
+    "ps4": ("1.0.0", ["remote.py", "requirements.txt"]),
+    "samsungtv": ("1.0.0", ["remote.py", "requirements.txt"]),
+    "wiiu": ("1.0.0", ["remote.py", "requirements.txt"]),
     "uptime": ("1.0.0", ["uptime.py"]),
 }
 
@@ -31,7 +34,7 @@ def build():
             if not re.fullmatch(r"[a-zA-Z0-9_-][a-zA-Z0-9_.-]{0,99}", name):
                 raise ValueError(f"Invalid filename {name}")
             folder = ROOT / "addons" / key
-            if key in ("jellyfin", "audiobookshelf") and name != "addon.json":
+            if key in ("jellyfin", "audiobookshelf", "ps4", "samsungtv", "wiiu") and name != "addon.json":
                 folder = ROOT / "shared"
             files[name] = (folder / name).read_text(encoding="utf-8")
         manifest = json.loads(files["addon.json"])

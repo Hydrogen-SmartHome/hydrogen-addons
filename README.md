@@ -15,9 +15,14 @@ Open **Settings → Add-on marketplace → Browse** in [Hydrogen](https://github
 | [Jellyfin](shared/README.md#jellyfin) | Remote playback controls | Hydrogen Python SDK |
 | [Mac](addons/mac/) | Battery, in use, screen lock and sleep for each Mac | Hydrogen Python SDK, macOS |
 | [Proxmox](addons/proxmox/) | VM and container status, CPU and memory, start and shut down | Hydrogen Python SDK |
+| [PlayStation 4](addons/ps4/) | Game status, Second Screen remote and Rest Mode | Hydrogen Python SDK and `pyps4-2ndscreen` |
+| [Samsung TV](addons/samsungtv/) | Tizen remote, volume, input and wake | Hydrogen Python SDK and `websocket-client` |
+| [Nintendo Wii U](addons/wiiu/) | Current title, game launching and shutdown | Hydrogen Python SDK, Aroma and Ristretto |
 | [Uptime log](addons/uptime/) | Record local availability every minute in uptime.csv | Python 3 and Hydrogen on localhost port 8123 |
 
 For Python SDK bridges, run `python3 -m venv .venv` and `.venv/bin/pip install ./sdk/python` once from the **hydrogen-home** repository root using Python 3.9 or newer. Start Hydrogen from that directory. MQTT must be enabled.
+
+See the [remote setup guide](https://github.com/Hydrogen-SmartHome/hydrogen-home/blob/main/docs/remotes.md). Each remote package includes the shared bridge and a requirements file.
 
 ## Distribution
 
@@ -41,6 +46,7 @@ python3 -m unittest discover -s addons/homeassistant
 python3 -m unittest discover -s addons/hpprinter
 python3 -m unittest discover -s addons/mac
 python3 -m unittest discover -s addons/proxmox
+python3 -m pip install -r shared/requirements.txt
 python3 -m unittest discover -s shared
 npm ci --prefix addons/homekit
 npm test --prefix addons/homekit
