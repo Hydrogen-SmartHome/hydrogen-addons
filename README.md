@@ -1,0 +1,33 @@
+# Official Hydrogen add-ons
+
+Open **Settings → Add-on marketplace → Browse** in [Hydrogen](https://github.com/Hydrogen-SmartHome/hydrogen-home). Choose **Install**, check the runtime below, then open **Settings → Add-ons** to configure and enable the bridge. Only install trusted code. Add-ons run with Hydrogen's operating system permissions.
+
+| Add-on | Features | Runtime |
+| --- | --- | --- |
+| [Apple Home & Siri](addons/homekit/) | Share selected accessories with Apple Home | Node.js 22 and `npm ci` in the installed homekit directory |
+| [Audiobookshelf](shared/README.md#audiobookshelf) | Latest unfinished audiobook and listening progress | Hydrogen Python SDK |
+| [Bambu Lab](addons/bambulab/) | Print progress, time remaining and temperatures on the LAN | Hydrogen Python SDK |
+| [Jellyfin](shared/README.md#jellyfin) | Remote playback controls | Hydrogen Python SDK |
+| [Uptime log](addons/uptime/) | Record local availability every minute in uptime.csv | Python 3 and Hydrogen on localhost port 8123 |
+
+For Python SDK bridges, run `python3 -m venv .venv` and `.venv/bin/pip install ./sdk/python` once from the **hydrogen-home** repository root using Python 3.9 or newer. Start Hydrogen from that directory. MQTT must be enabled.
+
+## Distribution
+
+The [marketplace release](https://github.com/Hydrogen-SmartHome/hydrogen-addons/releases/download/marketplace/catalog.json) distributes a single catalog. Servers supporting custom sources can use `H2_MARKETPLACE_REPO=Hydrogen-SmartHome/hydrogen-addons`. Hydrogen needs curl and a writable add-on directory. The catalog contains all source files required by each package, including separate copies of the shared media bridge. Dependencies are installed separately.
+
+## Contributing
+
+Start with the [add-on template](https://github.com/Hydrogen-SmartHome/hydrogen-addon-template). Add a folder under `addons/` with a unique ID, an `addon.json` manifest and the source. Register the version and public filenames in `build.py`. Increment the version of every affected package when changing shared files. Use flat UTF-8 files only. Keep secrets and runtime state out of the repository.
+
+Run `python3 build.py`, review the diff including `catalog.json`, and commit it alongside the source. The catalog must stay within 2 MiB. The workflow tests pull requests and publishes after tests pass on the default branch. The workflow can also be run manually from that branch.
+
+Run the tests from this repository with the SDK installed in the active Python environment.
+
+```sh
+python3 -m unittest test_catalog
+python3 -m unittest discover -s addons/bambulab
+python3 -m unittest discover -s shared
+npm ci --prefix addons/homekit
+npm test --prefix addons/homekit
+```
