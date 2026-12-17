@@ -1,0 +1,10 @@
+{
+  "name": "Proxmox",
+  "description": "Status, CPU and memory of your Proxmox virtual machines and containers, with start and shut down.",
+  "command": "python3",
+  "args": ["proxmox.py"],
+  "fields": [
+    { "key": "PVE_HOST", "label": "Proxmox address, e.g. 192.168.1.10 or pve.local:8006", "kind": "text", "required": true },
+    { "key": "PVE_TOKEN", "label": "API token: USER@REALM!NAME=SECRET", "kind": "password", "required": true }
+  ]
+}

@@ -12,6 +12,7 @@ Open **Settings → Add-on marketplace → Browse** in [Hydrogen](https://github
 | [Home Assistant](addons/homeassistant/) | Import rooms, device states and controls | Hydrogen Python SDK |
 | [HP printer](addons/hpprinter/) | Ink or toner levels, status and page count | Hydrogen Python SDK |
 | [Jellyfin](shared/README.md#jellyfin) | Remote playback controls | Hydrogen Python SDK |
+| [Proxmox](addons/proxmox/) | VM and container status, CPU and memory, start and shut down | Hydrogen Python SDK |
 | [Uptime log](addons/uptime/) | Record local availability every minute in uptime.csv | Python 3 and Hydrogen on localhost port 8123 |
 
 For Python SDK bridges, run `python3 -m venv .venv` and `.venv/bin/pip install ./sdk/python` once from the **hydrogen-home** repository root using Python 3.9 or newer. Start Hydrogen from that directory. MQTT must be enabled.
@@ -35,6 +36,7 @@ python3 -m unittest discover -s addons/bambulab
 python3 -m unittest discover -s addons/fritzbox
 python3 -m unittest discover -s addons/homeassistant
 python3 -m unittest discover -s addons/hpprinter
+python3 -m unittest discover -s addons/proxmox
 python3 -m unittest discover -s shared
 npm ci --prefix addons/homekit
 npm test --prefix addons/homekit
