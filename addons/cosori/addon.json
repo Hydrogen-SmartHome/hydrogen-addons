@@ -1,0 +1,11 @@
+{
+  "name": "Cosori air fryer",
+  "description": "Status, time left and temperature for each basket, a notification when food is ready, and a way to stop cooking.",
+  "command": "python3",
+  "args": ["cosori.py"],
+  "fields": [
+    { "key": "VESYNC_EMAIL", "label": "VeSync (Cosori app) email", "kind": "text", "required": true },
+    { "key": "VESYNC_PASSWORD", "label": "VeSync password", "kind": "password", "required": true },
+    { "key": "VESYNC_COUNTRY", "label": "Account country, two letters (default DE)", "kind": "text", "required": false }
+  ]
+}

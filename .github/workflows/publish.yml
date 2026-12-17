@@ -19,6 +19,7 @@ jobs:
       - run: python3 -m pip install ./hydrogen-home/sdk/python
       - run: python3 -m unittest discover -s addons/appletv
       - run: python3 -m unittest discover -s addons/bambulab
+      - run: python3 -m unittest discover -s addons/cosori
       - run: python3 -m unittest discover -s addons/fritzbox
       - run: python3 -m unittest discover -s addons/homeassistant
       - run: python3 -m unittest discover -s addons/hpprinter

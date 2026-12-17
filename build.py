@@ -9,6 +9,7 @@ PACKAGES = {
     "appletv": ("1.0.0", ["appletv.py", "README.md"]),
     "audiobookshelf": ("1.0.0", ["bridge.py", "README.md"]),
     "bambulab": ("1.0.0", ["bambu.py", "README.md"]),
+    "cosori": ("1.0.0", ["cosori.py", "requirements.txt", "README.md"]),
     "fritzbox": ("1.0.0", ["fritzbox.py", "README.md"]),
     "homeassistant": ("1.0.0", ["bridge.py", "README.md"]),
     "hpprinter": ("1.0.0", ["hpprinter.py", "README.md"]),
